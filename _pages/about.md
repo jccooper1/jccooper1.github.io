@@ -40,5 +40,3 @@ I completed my undergraduate thesis under the guidance of [Prof. Bo Zhao](https:
 </div>
 
 ---
-
-<a class="btncv" href="/cv/"><i class="fa-solid fa-file-lines"></i>&nbsp; View my CV</a>
