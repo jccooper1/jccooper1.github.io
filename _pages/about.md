@@ -37,6 +37,7 @@ I completed my undergraduate thesis under the guidance of [Prof. Bo Zhao](https:
   <span>Flow Matching</span>
   <span>Generative Modeling</span>
   <span>Text-to-Image Generation</span>
+  <span>World Models</span>
 </div>
 
 ---
