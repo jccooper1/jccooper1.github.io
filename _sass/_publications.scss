@@ -43,6 +43,11 @@
         display: inline-block;
       }
 
+      img.preview {
+        max-height: 9.5rem;
+        object-fit: cover;
+      }
+
       .abbr {
         margin-bottom: 0.5rem;
 

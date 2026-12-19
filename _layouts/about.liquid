@@ -58,12 +58,35 @@ layout: default
       {% include latest_posts.liquid %}
     {% endif %}
 
-    <!-- Selected papers -->
+    <!-- Preprints and selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ '/publications/' | relative_url }}#preprints" style="color: inherit">preprints</a>
+      </h2>
+      <div class="publications">
+        {% bibliography --group_by none --query @*[preprint=true]* %}
+      </div>
+
+      <h2>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a>
       </h2>
       {% include selected_papers.liquid %}
+    {% endif %}
+
+    <!-- Miscellaneous -->
+    {% if page.teaching_assistant %}
+      <h2>miscellaneous</h2>
+      <div class="misc">
+        <h3 class="misc-title">Teaching Assistant</h3>
+        <ul class="ta-list">
+          {% for course in page.teaching_assistant %}
+            <li>
+              <span class="course-code">{{ course.code }}</span>
+              {{ course.name }}
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
     {% endif %}
 
     <!-- Social -->

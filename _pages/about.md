@@ -10,7 +10,17 @@ profile:
   image: jianchong_profile.png
   image_circular: false # crops the image to make it circular
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes preprints (preprint={true}) and papers marked as "selected={true}"
+
+teaching_assistant:
+  - code: PHYS 211
+    name: Mechanics
+  - code: PHYS 212
+    name: Electromagnetism and Waves
+  - code: MATH 285
+    name: Differential Equations
+  - code: ECE 445
+    name: Senior Design
 social: true # includes social icons at the bottom of the page
 
 announcements:

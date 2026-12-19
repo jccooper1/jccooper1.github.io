@@ -246,6 +246,31 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Miscellaneous (about page)
+
+.misc {
+  .misc-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0.5rem 0 0.75rem;
+  }
+
+  .ta-list {
+    padding-left: 1.25rem;
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    .course-code {
+      display: inline-block;
+      min-width: 5.5rem;
+      font-weight: 600;
+      color: var(--global-theme-color);
+    }
+  }
+}
+
 // About page
 
 .about-page {

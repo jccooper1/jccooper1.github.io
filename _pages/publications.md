@@ -13,8 +13,18 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
+<h2 id="preprints">preprints</h2>
+
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --group_by none --query @*[preprint=true]* %}
+
+</div>
+
+<h2 id="publications">publications</h2>
+
+<div class="publications">
+
+{% bibliography --query @*[preprint!=true]* %}
 
 </div>
