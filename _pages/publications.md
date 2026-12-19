@@ -3,8 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: publications by Jianchong Chen in reverse chronological order.
-nav: true
-nav_order: 2
+nav: false
 ---
 
 <!-- _pages/publications.md -->
